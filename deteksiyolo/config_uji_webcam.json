@@ -1,0 +1,41 @@
+{
+  "device_id": "deteksi-1",
+  "kamera_id": "kamera-1",
+  "stream_url": "http://172.20.10.4/stream",
+  "kirim_ke_server": false,
+  "api_base": "http://127.0.0.1/smartgym/api",
+  "device_token": "ganti-dengan-token-acak-32-karakter",
+  "model": "yolov8n.pt",
+  "imgsz": 640,
+  "c_min": 0.5,
+  "r_min": 0.5,
+  "t_min_detik": 10,
+  "t_jeda_detik": 5,
+  "proses_tiap_detik": 0.5,
+  "heartbeat_detik": 60,
+  "batas_kamera_hilang_detik": 60,
+  "tampilkan_jendela": true,
+  "file_antrean": "antrean_uji.db",
+  "zona": [
+    {
+      "alat_id": 1,
+      "nama": "Treadmill",
+      "kotak": [
+        280,
+        12,
+        436,
+        290
+      ]
+    },
+    {
+      "alat_id": 2,
+      "nama": "Leg Adductor",
+      "kotak": [
+        77,
+        16,
+        234,
+        212
+      ]
+    }
+  ]
+}
